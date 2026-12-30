@@ -1,5 +1,10 @@
 # Design Vocabulary Glossary Builder AI Agent Skill
 
+![Animated demo](demo.gif)
+
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+
+
 A design vocabulary glossary builder skill for AI agent (framework-agnostic) that builds a precise design glossary so humans and agents critique UI in shared terms.
 
 This design vocabulary glossary builder is for creators and builders who use AI agent (framework-agnostic) and need a repeatable workflow instead of a one-off prompt. It solves this problem: You need a repeatable design vocabulary glossary builder workflow instead of improvising each time.
